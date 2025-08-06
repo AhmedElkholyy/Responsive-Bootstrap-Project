@@ -1,0 +1,176 @@
+.carousel-caption {
+  border-radius: 20px;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.logo {
+  height: 80px;
+  margin-right: 10px;
+}
+
+.my-custom-btn {
+  color: rgb(0, 0, 0) !important;
+  border-color: black !important;
+}
+
+.my-custom-btn:hover {
+  background-color: black !important;
+  color: rgb(255, 0, 0) !important;
+}
+
+.dropdown-menu li a:focus {
+  background-color: rgb(255, 0, 0);
+  color: rgb(0, 0, 0);
+}
+.title1 {
+  background-color: black;
+  color: rgb(255, 255, 255);
+  padding-left: 15px;
+border-radius: 10px;
+  
+}
+
+.card-img-top {
+  height: 350px;
+}
+.c2 .card {
+  border: none;
+}
+.c2 .card .img1 {
+  height: 320px;
+}
+
+.sidebar {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #ff0000;
+  padding: 10px;
+  border-radius: 50px;
+  z-index: 1000;
+}
+
+.sidebar a {
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+  text-align: center;
+  padding: 10px;
+}
+
+.sidebar a:hover {
+  background-color: #ffffff;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+.chat {
+  position: fixed;
+  top: 90%;
+  right: 0;
+
+  background-color: #ff0000;
+  color: black;
+  border-radius: 50px;
+  z-index: 1000;
+}
+.chat:hover {
+  color: #ffffff;
+  cursor: pointer;
+}
+.chat h6 {
+  padding-top: 6px;
+}
+
+.custom-modal .modal-content {
+  background-color: #000;
+  color: #fff;
+  border: 2px solid #ff0000;
+}
+
+.custom-modal .modal-title {
+  color: #ff0000;
+}
+
+.custom-modal .btn-close {
+  background-color: white;
+}
+
+.custom-modal input[type="text"],
+.custom-modal input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  background-color: #111;
+  border: 1px solid #ff0000;
+  color: #fff;
+}
+
+.custom-modal input::placeholder {
+  color: #bbb;
+}
+
+.custom-modal input:focus {
+  outline: none;
+  border-color: #ff0000;
+  box-shadow: 0 0 5px #ff0000;
+}
+
+.custom-modal .btn-login {
+  background-color: #ff0000;
+  color: #000;
+  font-weight: bold;
+  width: 100%;
+}
+
+.custom-modal .btn-login:hover {
+  background-color: #cc0000;
+}
+
+.custom-modal .btn-signup {
+  background-color: black;
+  border: 2px solid #ff0000;
+  color: #ff0000;
+  font-weight: bold;
+  width: 100%;
+}
+
+.custom-modal .btn-signup:hover {
+  background-color: #ff0000;
+  color: #000;
+}
+
+.custom-modal a {
+  color: #ff0000;
+  text-decoration: none;
+}
+
+.custom-modal a:hover {
+  text-decoration: underline;
+}
+footer {
+  background-color: black;
+}
+
+.contact-info .contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.contact-info .icon {
+  font-size: 24px;
+  color: #ff0000;
+  margin-right: 10px;
+}
+
+.contact-info small {
+  color: #aaa;
+  font-size: 12px;
+}
+
+.contact-info span {
+  color: white;
+  font-size: 14px;
+}
